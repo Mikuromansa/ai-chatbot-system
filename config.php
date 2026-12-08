@@ -20,7 +20,7 @@ function env_or(string $name, string $default = ''): string
 define('GEMINI_API_KEY', env_or('GEMINI_API_KEY'));
 
 // 使用するモデルID（小文字・数字・ハイフンのみ。AI Studio 画面の表示名ではない）
-define('GEMINI_MODEL', env_or('GEMINI_MODEL', 'gemini-3.1-flash-lite'));
+define('GEMINI_MODEL', env_or('GEMINI_MODEL', 'gemini-3.5-flash-lite'));
 
 // 質問文の最大文字数
 define('MAX_MESSAGE_LENGTH', 100);
